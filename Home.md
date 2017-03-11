@@ -1,4 +1,5 @@
-# Multilingual FrameNet Meeting March 25-26, 2017 at ICSI 
+# Multilingual FrameNet Meeting 
+# March 25-26, 2017 at ICSI 
 ## Preliminary agenda for 2017.03.26
 ## Quick reports on status of each FrameNet
 ###        (representatives present)
