@@ -1,8 +1,5 @@
 # Multilingual FrameNet Meeting March 25-26, 2017 at ICSI 
-1947 Center St. Suite 600, Berkeley, CA, 94704 
-
 ## Preliminary agenda for 2017.03.26
-
 ## Quick reports on status of each FrameNet
 ###        (representatives present)
 *            English (ICSI team)
