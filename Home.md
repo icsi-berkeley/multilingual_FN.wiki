@@ -1,6 +1,6 @@
-# Multilingual FrameNet Meeting 
-# March 25-26, 2017 at ICSI 
-## Preliminary agenda for 2017.03.26
+# Multilingual FrameNet Meeting #
+# March 25-26, 2017 at ICSI #
+## Preliminary agenda for 2017.03.26 # 
 ## Quick reports on status of each FrameNet (5-8 minutes each)
 ### (representatives present)
 * English (ICSI team)
@@ -24,7 +24,10 @@
 * Aligning Multilingual FN data: the story so far (Luca Gilardi)
 * Some Fundamental Questions about Frame Relations across Languages (Kyoko Ohara)
 * Developing the Multilingual web annotation tool (Ely Matos and Tiago Torrent)
-## Possible discussion topics/breakout groups
+----
+## Lunch #
+---
+## Possible discussion topics/breakout groups #
 * Status of the Parallel Annotation Project
 * What sort of annotation will produce the most useful cross-linguistic information?
 * How parallel or comparable should corpora be to provide useful cross-linguistic data on framing?
