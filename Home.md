@@ -1,7 +1,7 @@
 # Multilingual FrameNet Meeting 
 # March 25-26, 2017 at ICSI 
 ## Preliminary agenda for 2017.03.26
-## Quick reports on status of each FrameNet
+## Quick reports on status of each FrameNet (5-8 minutes each)
 ### (representatives present)
 * English (ICSI team)
 * Japanese (Kyoko Ohara)
@@ -13,7 +13,7 @@
 * Chinese
 * Spanish
 * French
-* Italian (Alessandro Lenci?)
+* Italian
 * Latvian
 * Hebrew
 * Arabic
