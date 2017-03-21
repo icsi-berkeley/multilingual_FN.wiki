@@ -27,11 +27,12 @@
 ----
 ## Lunch #
 ---
-## Preliminary topics for dicussion/breakout groups #
+## General Discussion #
+* Basic questions about what to do when situations are framed differently in different languages
+## Preliminary topics for discussion/breakout groups #
 * Status of the Parallel Annotation Project
 * What sort of annotation will produce the most useful cross-linguistic information?
 * How parallel or comparable should corpora be to provide useful cross-linguistic data on framing?
-* Basic questions about what to do when situations are framed differently in different languages
 * What are the trade-offs in representing meaning in frames/LUs vs. constructions? How do the trade-offs differ across languages?
 * What can Universal Dependencies tell us about constructions? What can AMR tell us about frames (and vice-versa)?
 * Plans for the meeting just before ACL in Vancouver
