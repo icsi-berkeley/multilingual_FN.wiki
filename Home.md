@@ -19,13 +19,13 @@
 * Arabic
 * Korean
 * Danish
-## Invited talks
+## Invited talks (20 min each + discussion)
 * Joint Development of Lexicon and Constructicon in FrameNet (Tiago Torrent)
 * Aligning Multilingual FN data: the story so far (Luca Gilardi)
 * Some Fundamental Questions about Frame Relations across Languages (Kyoko Ohara)
 * Developing the Multilingual web annotation tool (Ely Matos and Tiago Torrent)
 ----
-## Lunch #
+## Lunch # (~12:00-13:00)
 ---
 ## General Discussion #
 * Basic questions about what to do when situations are framed differently in different languages
