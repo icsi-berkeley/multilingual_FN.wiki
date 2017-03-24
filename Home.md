@@ -1,6 +1,8 @@
 # Multilingual FrameNet Meeting #
 # March 25-26, 2017 at ICSI #
+
 ## Preliminary agenda for 2017.03.26 # 
+If you haven't already, please help decide the agenda by filling out the survey: https://www.surveymonkey.com/r/YW3J72W
 ## Quick reports on status of each FrameNet (5-8 minutes each)
 ### (representatives present)
 * English (ICSI team)
@@ -19,13 +21,13 @@
 * Arabic
 * Korean
 * Danish
-## Invited talks (20 min each + discussion)
+## Invited talks (20 min each + discussion) #
 * Joint Development of Lexicon and Constructicon in FrameNet (Tiago Torrent)
 * Aligning Multilingual FN data: the story so far (Luca Gilardi)
 * Some Fundamental Questions about Frame Relations across Languages (Kyoko Ohara)
 * Developing the Multilingual web annotation tool (Ely Matos and Tiago Torrent)
 ----
-## Lunch # (~12:00-13:00)
+## Lunch  (~12:00-13:00, Takeout from [Gecko Gecko](http://www.geckogeckothai.com/) ) #
 ---
 ## General Discussion #
 * Basic questions about what to do when situations are framed differently in different languages
