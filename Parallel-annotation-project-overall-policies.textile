@@ -1,0 +1,8 @@
+
+
+* All languages will annotate with the Frames of English R 1.7
+* Each language will put in their specific:
+** TED talk separated into sentence per line
+** List of WF, POS and lemmas
+** List of layer types and label types
+** List of people
