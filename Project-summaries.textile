@@ -1,5 +1,5 @@
 
-|_. (representatives present)   |
+|_. Representatives present   |
 | English (ICSI team)          |
 | Japanese (Kyoko Ohara)       |
 | Portuguese (Tiago Torrent)   |
@@ -8,7 +8,7 @@
 | Swedish (Ben Lyngfelt)       |
 
 
-|_. (no representative present)|
+|_. No representative present |
 | Chinese |
 | Spanish |
 | French |
