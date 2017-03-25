@@ -19,6 +19,8 @@ h3. Representatives present
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Swedish FrameNet++ (Ben Lyngfelt) | 1200 | 40,000  | not many  | not many |
 
+*Summary* Started in 2009, still ongoing as part of a larger language technology infrastructure effort, but the main source of funding dried up in 2015.
+*Publication:* [https://spraakbanken.gu.se/eng/research/swefn/publications]
 
 h3. No representative present
 
