@@ -2,7 +2,11 @@
 
 * All projects will annotate with the Frames of English R 1.7
 ** Where no frame fits, they will indicate the nearest frame and what the difference is
-** Where an FE is needed and doesn't exist, they will indicate what sort of FE is needed for the frame in language X, including core or ET, and proposed name
+** Where an FE is needed and doesn't exist, indicate this in the LU creation frame, and 
+give it a name and a definition and mark it as one of the following:
+*** missing core FE
+*** missing peripheral FE
+*** missing extra-thematic FE
 * In advance, each project will put into the annotation tool their specific:
 ** TED talk separated into sentence per line
 ** List of WF, POS and lemmas
