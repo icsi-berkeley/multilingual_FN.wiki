@@ -1,24 +1,49 @@
 
-|_. Representatives present   |
-| English (ICSI team)          |
-| Japanese (Kyoko Ohara)       |
-| Portuguese (Tiago Torrent)   |
-| German  (German FN team)     |
-| Dutch (Piek Vossen)          |
-| Swedish (Ben Lyngfelt)       |
+*Representatives present*
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| English (ICSI team)          | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Japanese (Kyoko Ohara)       | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Portuguese (Tiago Torrent)   | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| German  (German FN team)     | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Dutch (Piek Vossen)          | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Swedish FrameNet++ (Ben Lyngfelt) | 1200 | 40,000  | not many  | not many |
 
 
-++No representative present++
+*No representative present*
 
-|_. Project | Frames | LUs | Anno Frames | Anno Sets | 
-| Chinese | | | | | 
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Chinese | | | | |
 
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Spanish | | | | |
 
-| Spanish |
-| French |
-| Italian |
-| Latvian |
-| Hebrew |
-| Arabic |
-| Korean |
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| French | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Italian | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Latvian | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Hebrew | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Arabic | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+| Korean | | | | |
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Danish |
