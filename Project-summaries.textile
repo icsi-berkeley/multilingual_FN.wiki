@@ -8,8 +8,12 @@
 | Swedish (Ben Lyngfelt)       |
 
 
-|_. No representative present |
-| Chinese |
+++No representative present++
+
+|_. Project | Frames | LUs | Anno Frames | Anno Sets | 
+| Chinese | | | | | 
+
+
 | Spanish |
 | French |
 | Italian |
