@@ -8,13 +8,13 @@ If you haven't already, please help decide the agenda by filling out the survey:
 
 h2. Quick reports on status of each FrameNet (5-8 minutes each)
 
-|_.(representatives present) |_. (no representative present)|
+|_.(representatives present)   |_. (no representative present)|
 | English (ICSI team)          | Chinese |
 | Japanese (Kyoko Ohara)       | Spanish |
 | Portuguese (Tiago Torrent)   | French |
 | German  (German FN team)     | Italian |
 | Dutch (Piek Vossen)          | Latvian |
-| Swedish (Ben Lyngfelt?)      | Hebrew |
+| Swedish (Ben Lyngfelt)       | Hebrew |
 |                              | Arabic |
 |                              | Korean |
 |                              | Danish |
@@ -51,9 +51,7 @@ Suggested sources:
 |             | Wikihow article "How to not procrastinate" | 
 
 
-
 * What are the trade-offs in representing meaning in frames/LUs vs. constructions? How do the trade-offs differ across languages?
 * What can Universal Dependencies tell us about constructions? What can AMR tell us about frames (and vice-versa)?
 * Plans for the meeting just before ACL in Vancouver
 
-***
