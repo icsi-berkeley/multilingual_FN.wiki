@@ -4,7 +4,7 @@ h1. March 25-26, 2017 at ICSI
 
 h2. Preliminary agenda for 2017.03.26
 
-If you haven't already, please help decide the agenda by filling out the survey: https://www.surveymonkey.com/r/YW3J72W
+If you haven't already, please help decide the agenda by filling out the survey: "https://www.surveymonkey.com/r/YW3J72W":https://www.surveymonkey.com/r/YW3J72W
 
 h2. Quick reports on status of each FrameNet (5-8 minutes each)
 
@@ -12,12 +12,12 @@ h2. Quick reports on status of each FrameNet (5-8 minutes each)
 | English (ICSI team)          | Chinese |
 | Japanese (Kyoko Ohara)       | Spanish |
 | Portuguese (Tiago Torrent)   | French |
-| German  (German FN team)     | Italian
+| German  (German FN team)     | Italian |
 | Dutch (Piek Vossen)          | Latvian |
 | Swedish (Ben Lyngfelt?)      | Hebrew |
-|                              | Arabic | 
-|                              | Korean | 
-|                              | Danish | 
+|                              | Arabic |
+|                              | Korean |
+|                              | Danish |
 
 h2. Invited talks (20 min each + discussion)
 
