@@ -4,22 +4,37 @@ h3. Representatives present
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | English (ICSI team)          | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Japanese (Kyoko Ohara)       | | | | |
+
+*Summary:*
+*Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Portuguese (Tiago Torrent)   | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | German  (German FN team)     | | | | |
+
+*Summary:*
+*Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Dutch (Piek Vossen)          | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Swedish FrameNet++ (Ben Lyngfelt) | 1200 | 40,000  | not many  | not many |
 
-*Summary* Started in 2009, still ongoing as part of a larger language technology infrastructure effort, but the main source of funding dried up in 2015.
+*Summary:* Started in 2009, still ongoing as part of a larger language technology infrastructure effort, but the main source of funding dried up in 2015.
 *Publication:* "https://spraakbanken.gu.se/eng/research/swefn/publications":https://spraakbanken.gu.se/eng/research/swefn/publications
 
 h3. No representative present
@@ -27,26 +42,53 @@ h3. No representative present
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Chinese | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Spanish | | | | |
+
+*Summary:*
+*Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | French | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Italian | | | | |
+
+*Summary:*
+*Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Latvian | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Hebrew | | | | |
+
+*Summary:*
+*Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Arabic | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Korean | | | | |
 
+*Summary:*
+*Publications:*
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| Danish |
+| Danish | | | | |
+
+*Summary:*
+*Publications:*
