@@ -7,6 +7,7 @@ give it a name and a definition and mark it as one of the following:
 *** missing core FE
 *** missing peripheral FE
 *** missing extra-thematic FE
+** Where a semantic type is needed but none exists, ...
 * In advance, each project will put into the annotation tool their specific:
 ** TED talk separated into sentence per line
 ** List of WF, POS and lemmas
