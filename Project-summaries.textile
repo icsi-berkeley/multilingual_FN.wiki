@@ -1,5 +1,6 @@
 
-*Representatives present*
+.h3 Representatives present
+
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | English (ICSI team)          | | | | |
 
@@ -19,7 +20,7 @@
 | Swedish FrameNet++ (Ben Lyngfelt) | 1200 | 40,000  | not many  | not many |
 
 
-*No representative present*
+.h3 No representative present
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Chinese | | | | |
