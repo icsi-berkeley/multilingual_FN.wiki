@@ -1,7 +1,8 @@
 
 h3. Representatives present
 
-|_. Project | Frames | LUs | Anno Frames | Anno Sets |
+
+|_. Project |_. Frames |_. LUs |_. Anno Frames |_. Anno Sets |
 | English (ICSI team)          | | | | |
 
 *Summary:*
