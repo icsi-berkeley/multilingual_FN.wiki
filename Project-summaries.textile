@@ -30,11 +30,9 @@ Ohara, Kyoko Hirose. 2009. "Frame-based contrastive lexical semantics in Japanes
 * Research plans: (a) Improve Multilingual Knowledge Base on Tourism adding Chatterbot to the app; (b) Improve BP Constructicon and CARMA Parser; (c) Align BP and Swe Constructicons.
 
 *Publications:*
-
 "FrameNet-Based Automatic Suggestion of Translation Equivalents":http://link.springer.com/chapter/10.1007%2F978-3-319-41552-9_35
 
-"Constructional Analysis Using Constrained Spreading Activation in a FrameNet-Based Structured Connectionist Model":
-https://ai.vub.ac.be/aaai-construction-grammar-2017/ 
+"Constructional Analysis Using Constrained Spreading Activation in a FrameNet-Based Structured Connectionist Model":https://ai.vub.ac.be/aaai-construction-grammar-2017 
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | German  (German FN team)     | | | | |
