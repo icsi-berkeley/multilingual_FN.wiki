@@ -14,7 +14,7 @@ h2. Quick reports on status of each FrameNet (5-8 minutes each)
 | Portuguese (Tiago Torrent)   | French |
 | German  (German FN team)     | Italian |
 | Dutch (Piek Vossen)          | Latvian |
-| Swedish (Ben Lyngfelt)       | Hebrew |
+| German  (German FN team)     | Hebrew |
 |                              | Arabic |
 |                              | Korean |
 |                              | Danish |
