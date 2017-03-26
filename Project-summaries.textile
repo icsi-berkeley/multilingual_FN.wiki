@@ -24,6 +24,11 @@ h3. Representatives present
 
 *Summary:*
 *Publications:*
+$:FrameNet-Based Automatic Suggestion of Translation Equivalents
+URL for publication 1: http://link.springer.com/chapter/10.1007%2F978-3-319-41552-9_35
+
+2: Constructional Analysis Using Constrained Spreading Activation in a FrameNet-Based Structured Connectionist Model
+$:https://ai.vub.ac.be/aaai-construction-grammar-2017/ 
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | German  (German FN team)     | | | | |
