@@ -13,7 +13,7 @@ h2. Quick reports on status of each FrameNet (5-8 minutes each)
 | Japanese (Kyoko Ohara)       | Spanish |
 | FN Brasil (Tiago Torrent)    | French |
 | Swedish FN++  (Ben Lyngfelt) | Italian |
-| Dutch (Piek Vossen)          | Latvian |
+| Dutch FN (Piek Vossen)          | Latvian |
 | German  (German FN team)     | Hebrew |
 |                              | Arabic |
 |                              | Korean |
