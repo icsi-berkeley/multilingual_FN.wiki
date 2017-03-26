@@ -20,15 +20,21 @@ h3. Representatives present
 
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| Portuguese (Tiago Torrent)   | | | | |
+| FrameNet Brasil (Tiago Torrent)   | | | | |
 
 *Summary:*
-*Publications:*
-$:FrameNet-Based Automatic Suggestion of Translation Equivalents
-URL for publication 1: http://link.springer.com/chapter/10.1007%2F978-3-319-41552-9_35
+* Started: 2008 
+* Team: 5 researchers, 1 postdoc, 7 PhD students, 1 MA student, 7 undergraduate students, 2 external staff 
+* Annotation: manual (100%) 
+* Current funding: CNPq : R$ 55,000.00; CAPES/STINT: R$ 150,000.00 Prospective Funding: R$ 40,000.00 FAPEMIG Student salaries are payed for by UFJF 
+* Research plans: (a) Improve Multilingual Knowledge Base on Tourism adding Chatterbot to the app; (b) Improve BP Constructicon and CARMA Parser; (c) Align BP and Swe Constructicons.
 
-2: Constructional Analysis Using Constrained Spreading Activation in a FrameNet-Based Structured Connectionist Model
-$:https://ai.vub.ac.be/aaai-construction-grammar-2017/ 
+*Publications:*
+
+"FrameNet-Based Automatic Suggestion of Translation Equivalents":http://link.springer.com/chapter/10.1007%2F978-3-319-41552-9_35
+
+"Constructional Analysis Using Constrained Spreading Activation in a FrameNet-Based Structured Connectionist Model":
+https://ai.vub.ac.be/aaai-construction-grammar-2017/ 
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | German  (German FN team)     | | | | |
