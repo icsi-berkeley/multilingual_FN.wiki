@@ -11,8 +11,8 @@ h2. Quick reports on status of each FrameNet (5-8 minutes each)
 |_.(representatives present)   |_. (no representative present)|
 | English (ICSI team)          | Chinese |
 | Japanese (Kyoko Ohara)       | Spanish |
-| Portuguese (Tiago Torrent)   | French |
-| German  (German FN team)     | Italian |
+| FN Brasil (Tiago Torrent)    | French |
+| Swedish FN++  (Ben Lingfelt) | Italian |
 | Dutch (Piek Vossen)          | Latvian |
 | German  (German FN team)     | Hebrew |
 |                              | Arabic |
