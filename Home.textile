@@ -27,7 +27,9 @@ h2. Invited talks (20 min each + discussion)
 * Developing the Multilingual web annotation tool (Ely Matos and Tiago Torrent)
 
 ***
+
 h2. Lunch  (~12:00-13:00, Takeout from "Gecko Gecko":http://www.geckogeckothai.com) )
+
 ***
 
 h2.  General Discussion
