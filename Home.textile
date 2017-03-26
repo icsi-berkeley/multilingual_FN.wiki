@@ -53,6 +53,7 @@ Suggested sources:
 |             | Wikihow article "How to not procrastinate" | 
 
 * What are the trade-offs in representing meaning in frames/LUs vs. constructions? How do the trade-offs differ across languages?
+* Stackoverflow/ WIki/ OWN platform, etc. for collaboration? 
 * A discussion about future plans for 
 ** Berkeley FrameNet (i.e.: what happens after there is no more funding or people leave (for whatever reason) ... what will happen to FrameNet and its data long-term?) 
 ** Long term funding strategies, specifically partnering with industry 
