@@ -38,8 +38,8 @@ h2.  General Discussion
 
 h2. Preliminary topics for discussion/breakout groups
 
-* Status of the Parallel Annotation Project
 * What sort of annotation will produce the most useful cross-linguistic information?
+* Status of the Parallel Annotation Project
 * How parallel or comparable should corpora be to provide useful cross-linguistic data on framing?
 Suggested sources:
 
@@ -51,7 +51,6 @@ Suggested sources:
 | Illiad      | Sports event reports |
 | Open source help texts (KDE, Mozilla) | Wikitravel |
 |             | Wikihow article "How to not procrastinate" | 
-
 
 * What are the trade-offs in representing meaning in frames/LUs vs. constructions? How do the trade-offs differ across languages?
 * What can Universal Dependencies tell us about constructions? What can AMR tell us about frames (and vice-versa)?
