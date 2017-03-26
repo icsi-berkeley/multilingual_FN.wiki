@@ -53,6 +53,7 @@ Boas, Hans C. and Ryan Dux. 2013e. "Semantic frames for foreign-language educati
 | Dutch (Piek Vossen)          | | | | |
 
 *Summary:*
+We started 1 January 2017 and the first annotation round will end by May 2017. We already created tools and resources to prepare (annotation tool, Dutch Predicate Matrix (SemLink). We probably do a second round of annotation on nominalisations. The data is used to test (un)supervised acquisition and the development of a Open Dutch FrameNet linked to the Open Dutch WordNet. Project proposal will be submitted in September 2017, if accepted, we start in 2018. Team consists of 2 PostDocs and student assistants for the annotation. Also research master students are involved.
 *Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
