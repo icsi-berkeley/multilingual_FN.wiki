@@ -42,7 +42,9 @@ All by hand. On-line learner dictionary "G-FOL":http://coerll.utexas.edu/frames/
 * Manual annotation 
 * In existence since 2012 
 * Low-level funding (from UT Austin)
-*Publications:*
+*Publications:* 
+Boas, Hans C., Dux, Ryan, and Alexander Ziem. 2016b. "Frames and constructions in an online learner’s dictionary of German.[PDF] ":http://sites.la.utexas.edu/hcb/files/2016/09/Boas-et-al.-2016.pdf In S. De Knop and Gaetanelle Guilquin (eds.), Applied Construction Grammar, 303-326. Berlin/Boston: de Gruyter.
+Publication 2: 2013e. Boas, Hans C. and Ryan Dux. “Semantic frames for foreign-language education: Towards a German frame-based dictionary.”:http://sites.la.utexas.edu/hcb/files/2011/10/Boas-Dux-2013-uncorrectedproofs.pdf Veridas On-Line 1/2013, 81-100.
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Dutch (Piek Vossen)          | | | | |
