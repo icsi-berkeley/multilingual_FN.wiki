@@ -8,8 +8,6 @@ If you haven't already, please help decide the agenda by filling out the survey:
 
 h2. Quick reports on status of each FrameNet (5-8 minutes each)
 
-"Project summaries page":Project-summaries
-
 |_.(representatives present)   |_. (no representative present)|
 | English (ICSI team)          | Chinese |
 | Japanese (Kyoko Ohara)       | Spanish |
