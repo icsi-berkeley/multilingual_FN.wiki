@@ -8,7 +8,7 @@ h3. Representatives present
 *Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| Japanese (Kyoko Ohara)       | | | | |
+| Japanese FN (Kyoko Ohara)       | | | | |
 
 *Summary:* The Japanese FrameNet project was launched in July 2002, with Kyoko Ohara (Keio University) as PI. Current team includes Hiroaki Sato (Senshu University) and Hiroaki Saito (Keio University) as co-PIs, as well as two annotators and two programmers. Most of the JFN annotation processes are done manually. Currently the JFN project is funded by two Grants-in-Aid for Scientific Research: one is for releasing annotation on the Balanced Corpus of Contemporary Written Japanese (BCCWJ) (Apr. 2013 through Mar. 2017); the other is for building a constructicon of Japanese (Apr. 2015 through Mar. 2018). In addition to the two research programs, we started collaboration with the NINJAL Parsed Corpus of Modern Japanese (NPCMJ) project, so that JFN and NPCMJ’s Treebank (a syntactically annotated corpus) will seamlessly be linked.
 
@@ -37,7 +37,11 @@ Ohara, Kyoko Hirose. 2009. "Frame-based contrastive lexical semantics in Japanes
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | German  (German FN team)     | | | | |
 
-*Summary:*
+*Summary:* 
+All by hand. On-line learner dictionary "G-FOL":http://coerll.utexas.edu/frames/ 
+* Manual annotation 
+* In existence since 2012 
+* Low-level funding (from UT Austin)
 *Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
