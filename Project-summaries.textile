@@ -59,11 +59,13 @@ Boas, Hans C., Dux, Ryan, and Alexander Ziem. 2016b. "Frames and constructions i
 Boas, Hans C. and Ryan Dux. 2013e. "Semantic frames for foreign-language education: Towards a German frame-based dictionary.":http://sites.la.utexas.edu/hcb/files/2011/10/Boas-Dux-2013-uncorrectedproofs.pdf Veridas On-Line 1/2013, 81-100.
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| Dutch (Piek Vossen)          | | | | |
+| Open Dutch FrameNet (Piek Vossen)          | 651 | about 1,500 | 651| 3,898|
 
 *Summary:*
 We started 1 January 2017 and the first annotation round will end by May 2017. We already created tools and resources to prepare (annotation tool, Dutch Predicate Matrix (SemLink). We probably do a second round of annotation on nominalisations. The data is used to test (un)supervised acquisition and the development of a Open Dutch FrameNet linked to the Open Dutch WordNet. Project proposal will be submitted in September 2017, if accepted, we start in 2018. Team consists of 2 PostDocs and student assistants for the annotation. Also research master students are involved.
 *Publications:*
+No publications yet. Probably next LREC
+
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Swedish FrameNet++ (Ben Lyngfelt) | 1200 | 40,000  | not many  | not many |
