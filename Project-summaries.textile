@@ -21,7 +21,7 @@ Ohara, Kyoko Hirose. 2009. "Frame-based contrastive lexical semantics in Japanes
 
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| FrameNet Brasil (Tiago Torrent)   | | | | |
+| FrameNet Brasil (Tiago Torrent)   | 1,344 |EN 921; ES 533; PT 1,879 | 249| 18,526|
 
 *Summary:*
 * Started: 2008 
