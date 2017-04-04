@@ -66,9 +66,9 @@ Frames & translation ENG-GER:
 2013: a study on direct object in topic position in German and how it translates into English
 
 *Publications*
-"Constructions-and-frames analysis of translations: The interplay of syntax and semantics in translations between English and German":http://www.jbe-platform.com/content/journals/10.1075/cf.5.2.02cul
+Czulo, Oliver. 2013. "Constructions-and-frames analysis of translations: The interplay of syntax and semantics in translations between English and German":http://www.jbe-platform.com/content/journals/10.1075/cf.5.2.02cul
 
-"Aspects of a primacy of frame model of translation (to appear)":http://langsci-press.org/catalog/book/132
+Czulo, Oliver _et al._ (to appear). "Aspects of a primacy of frame model of translation":http://langsci-press.org/catalog/book/132
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Open Dutch FrameNet (Piek Vossen)          | 651 | about 1,500 | 651| 3,898|
