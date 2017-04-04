@@ -36,10 +36,18 @@ Peron-Corrêa S., Diniz A., Lara M., Matos E., Torrent T. (2016) "FrameNet-Based
 Ely Matos, Tiago Torrent, Vânia Almeida, Adrieli Laviola, Ludmila Lage, Natália Marção and Tatiane Tavares. 2017. "Constructional Analysis Using Constrained Spreading Activation in a FrameNet-Based Structured Connectionist Model":https://ai.vub.ac.be/aaai-construction-grammar-2017. Presentation at Construction Grammar and NLU, AAAI Spring Symposium, Stanford, March 27-29 2017
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| German  (German FN team)     | | | | |
+| German (SALSA)  (German FN team)     |1,826 | 1,028 | 1,826| 36,000|
+| German  (U Texas) (German FN team)     | | | | |
 
 *Summary:* 
-All by hand. On-line learner dictionary "G-FOL":http://coerll.utexas.edu/frames/ 
+SALSA (U Saarlandes): All the above mentioned SALSA data refers to Release 2 of the SALSA project headed by Manfred Pinkal. Ruppenhofer, Sporleder and Rehbein were part of project team. Semantic annotations were manual. Currently, there is no funding and nobody is working with the SALSA data anymore. 
+
+*Publications:* 
+
+Rehbein _et al._ KOVENS 2012: Adding nominal spice to SALSA – frame-semantic annotation of German nouns and verbs
+[PDF]:http://www.oegai.at/konvens2012/proceedings/14_rehbein12o/14_rehbein12o.pdf 
+
+German FN (U Texas): All by hand. On-line learner dictionary "G-FOL":http://coerll.utexas.edu/frames/ 
 * Manual annotation 
 * In existence since 2012 
 * Low-level funding (from UT Austin)
