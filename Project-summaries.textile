@@ -38,6 +38,7 @@ Ely Matos, Tiago Torrent, Vânia Almeida, Adrieli Laviola, Ludmila Lage, Natáli
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | German (SALSA)  (German FN team)     |1,826 | 1,028 | 1,826| 36,000|
 | German  (U Texas) (German FN team)     | | | | |
+| Frames & translation ENG-GER | | | | |
 
 
 *Summary:* 
