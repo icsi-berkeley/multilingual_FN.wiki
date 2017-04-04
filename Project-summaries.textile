@@ -39,6 +39,7 @@ Ely Matos, Tiago Torrent, Vânia Almeida, Adrieli Laviola, Ludmila Lage, Natáli
 | German (SALSA)  (German FN team)     |1,826 | 1,028 | 1,826| 36,000|
 | German  (U Texas) (German FN team)     | | | | |
 
+
 *Summary:* 
 SALSA (U Saarlandes): All the above mentioned SALSA data refers to Release 2 of the SALSA project headed by Manfred Pinkal. Ruppenhofer, Sporleder and Rehbein were part of project team. Semantic annotations were manual. Currently, there is no funding and nobody is working with the SALSA data anymore. 
 
@@ -55,7 +56,19 @@ German FN (U Texas): All by hand. On-line learner dictionary "G-FOL":http://coer
 
 Boas, Hans C., Dux, Ryan, and Alexander Ziem. 2016b. "Frames and constructions in an online learner’s dictionary of German.[PDF]":http://sites.la.utexas.edu/hcb/files/2016/09/Boas-et-al.-2016.pdf In S. De Knop and Gaetanelle Guilquin (eds.), Applied Construction Grammar, 303-326. Berlin/Boston: de Gruyter.
 
-Boas, Hans C. and Ryan Dux. 2013e. "Semantic frames for foreign-language education: Towards a German frame-based dictionary.":http://sites.la.utexas.edu/hcb/files/2011/10/Boas-Dux-2013-uncorrectedproofs.pdf Veridas On-Line 1/2013, 81-100.
+Boas, Hans C. and Ryan Dux. 2013e. "Semantic frames for foreign-language education: Towards a German frame-based dictionary.":http://sites.la.utexas.edu/hcb/files/2011/10/Boas-Dux-2013-uncorrectedproofs.pdf Veridas On-Line 1/2013, 
+81-100.
+
+*Summary* 
+
+2011-2012: manual annotation based on a parallel treebank mode in TrEd
+
+2013: a study on direct object in topic position in German and how it translates into English
+
+*Publications*
+"Constructions-and-frames analysis of translations: The interplay of syntax and semantics in translations between English and German":http://www.jbe-platform.com/content/journals/10.1075/cf.5.2.02cul
+
+"Aspects of a primacy of frame model of translation (to appear)":http://langsci-press.org/catalog/book/132
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
 | Open Dutch FrameNet (Piek Vossen)          | 651 | about 1,500 | 651| 3,898|
