@@ -44,8 +44,8 @@ SALSA (U Saarlandes): All the above mentioned SALSA data refers to Release 2 of 
 
 *Publications:* 
 
-Rehbein _et al._ KOVENS 2012: Adding nominal spice to SALSA – frame-semantic annotation of German nouns and verbs
-[PDF]:http://www.oegai.at/konvens2012/proceedings/14_rehbein12o/14_rehbein12o.pdf 
+Rehbein _et al._ KOVENS 2012: "Adding nominal spice to SALSA – frame-semantic annotation of German nouns and verbs
+[PDF]":http://www.oegai.at/konvens2012/proceedings/14_rehbein12o/14_rehbein12o.pdf 
 
 German FN (U Texas): All by hand. On-line learner dictionary "G-FOL":http://coerll.utexas.edu/frames/ 
 * Manual annotation 
