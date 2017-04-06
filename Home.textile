@@ -2,9 +2,16 @@ h1. Multilingual FrameNet Meeting
 
 h1. March 25-26, 2017 at ICSI
 
-h2. Preliminary agenda for 2017.03.26
+h2. Agenda for 2017.03.15
 
-If you haven't already, please help decide the agenda by filling out the survey: "https://www.surveymonkey.com/r/YW3J72W":https://www.surveymonkey.com/r/YW3J72W
+* Discussions of progress and problems of FrameNet-based projects for each language. 
+* Demonstration of new Multilingual annotation tool "Web Tool" (Tiago Torrent, FrameNet Brasil)
+** Discussion of bugs in and feature requests for the annotation tool
+* Discussion of future texts to be annotated, and their copyright status and availability across languages
+
+h2. Agenda for 2017.03.26
+
+The survey is now closed: "https://www.surveymonkey.com/r/YW3J72W":https://www.surveymonkey.com/r/YW3J72W
 
 h2. Quick reports on status of each FrameNet (5-8 minutes each)
 
@@ -28,7 +35,7 @@ h2. Invited talks (20 min each + discussion)
 
 ***
 
-h2. Lunch  (~12:00-13:00, Takeout from "Gecko Gecko":http://www.geckogeckothai.com) )
+h2. Working lunch  (~12:00-13:00, Takeout from "Gecko Gecko":http://www.geckogeckothai.com) )
 
 ***
 
@@ -59,4 +66,3 @@ Suggested sources:
 ** Long term funding strategies, specifically partnering with industry 
 * What can Universal Dependencies tell us about constructions? What can AMR tell us about frames (and vice-versa)?
 * Plans for the meeting just before ACL in Vancouver
-
