@@ -2,7 +2,7 @@ h1. Multilingual FrameNet Meeting
 
 h1. March 25-26, 2017 at ICSI
 
-h2. Agenda for 2017.03.15
+h2. Agenda for 2017.03.25
 
 * Discussions of progress and problems of FrameNet-based projects for each language. 
 * Demonstration of new Multilingual annotation tool "Web Tool" (Tiago Torrent, FrameNet Brasil)
