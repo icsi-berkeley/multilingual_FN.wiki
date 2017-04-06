@@ -65,4 +65,4 @@ Suggested sources:
 ** Berkeley FrameNet (i.e.: what happens after there is no more funding or people leave (for whatever reason) ... what will happen to FrameNet and its data long-term?) 
 ** Long term funding strategies, specifically partnering with industry 
 * What can Universal Dependencies tell us about constructions? What can AMR tell us about frames (and vice-versa)?
-* Plans for the meeting just before ACL in Vancouver
+* Plans for the meeting in conjunction with ACL in Vancouver
