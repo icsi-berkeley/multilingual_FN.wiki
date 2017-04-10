@@ -1,0 +1,36 @@
+
+# Changes to MLFN Tool:
+##  Add Comment field to each annotation set
+##  Add dedicated field to select extra-thematic FEs from list from the Book or  “Other” to each annotation set
+### Add "See Comment/ET FE" label to mark the part of the string to which a comment or extra-thematic FE refers.
+##  Try to implement basic annotation flow control
+##  Try to implement a connection between the comment field and Github’s “Issues” bug-tracking function 
+# Joint Annotation Task:
+##  Other teams should upload files to github ICSI-Berkeley/ multilingual_fn/parallelAnno
+### TED Talk text split into sentence per line
+### Word form <space> POS <space> lemma for all lemmas in text
+### Layers and labels needed for that language
+# Next texts to be annotated: (in the order of attack)
+Note: The texts in Boldface will be annotated first, under the “no changes to FN 1.7” policy.  In addition to the texts listed here, there was also discussion of annotating fInancial domain texts, and the WikiHow text “” was suggested as a first step.
+##  TED Talk: Do schools kill creativity? (~270 sentences) (closest translation)
+##  Sherlock Holmes:
+### The Adventure of the Speckled Band (~100 sents) (medium translation)
+##  Wikipedia article on Germany (lead) (~50 sents) (most distant, basically independently written)
+##  Firefox Support text: Search suggestions in firefox (lead) (close translation)
+##  Sherlock Holmes:
+### The Adventure of the Dancing Man (medium translation)
+##  Wikihow: How not to procrastinate (somewhat distant--partially translated)
+# Next meetings:
+##  ACL 2017 (Vancouver) Collocated meeting  ---Collin will run the When is good pool again and report back
+##  EMNLP (Copenhagen) Sept 7-11
+##  LSA (Salt Lake City) early  Jan 2018?
+##  LREC May 2018 (Miyazaki, Japan)?
+##  ICCG 10 Jul 2018 (Paris)?
+##  Austin Fall 2018?
+# Knowledge Exchange
+##  FN (Mothership) training material will be uploaded to Github
+##  Results of survey will be posted on the wiki
+# Possible Funding Sources:
+##  Bloomberg et al. - financial news
+##  Existing users
+##  cost.eu
