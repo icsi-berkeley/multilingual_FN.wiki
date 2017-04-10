@@ -11,7 +11,7 @@
 ### Word form <space> POS <space> lemma for all lemmas in text
 ### Layers and labels needed for that language
 # Next texts to be annotated: (in the order of attack)
-Note: The texts in Boldface will be annotated first, under the “no changes to FN 1.7” policy.  In addition to the texts listed here, there was also discussion of annotating fInancial domain texts, and the WikiHow text “” was suggested as a first step.
+Note: The texts in *Boldface* will be annotated first, under the “no changes to FN 1.7” policy.  In addition to the texts listed here, there was also discussion of annotating fInancial domain texts, and the WikiHow text “” was suggested as a first step.
 ##  *TED Talk: Do schools kill creativity? (~270 sentences) (closest translation)*
 ##  *Sherlock Holmes:*
 ### *The Adventure of the Speckled Band (~100 sents) (medium translation)*
