@@ -12,15 +12,15 @@
 ### Layers and labels needed for that language
 # Next texts to be annotated: (in the order of attack)
 Note: The texts in Boldface will be annotated first, under the “no changes to FN 1.7” policy.  In addition to the texts listed here, there was also discussion of annotating fInancial domain texts, and the WikiHow text “” was suggested as a first step.
-##  TED Talk: Do schools kill creativity? (~270 sentences) (closest translation)
-##  Sherlock Holmes:
-### The Adventure of the Speckled Band (~100 sents) (medium translation)
-##  Wikipedia article on Germany (lead) (~50 sents) (most distant, basically independently written)
+##  *TED Talk: Do schools kill creativity? (~270 sentences) (closest translation)*
+##  *Sherlock Holmes:*
+### *The Adventure of the Speckled Band (~100 sents) (medium translation)*
+##  *Wikipedia article on Germany (lead) (~50 sents) (most distant, basically independently written)*
 ##  Firefox Support text: Search suggestions in firefox (lead) (close translation)
 ##  Sherlock Holmes:
 ### The Adventure of the Dancing Man (medium translation)
 ##  Wikihow: How not to procrastinate (somewhat distant--partially translated)
-# Next meetings:
+# Possible next meetings:
 ##  ACL 2017 (Vancouver) Collocated meeting  ---Collin will run the When is good pool again and report back
 ##  EMNLP (Copenhagen) Sept 7-11
 ##  LSA (Salt Lake City) early  Jan 2018?
