@@ -1,0 +1,5 @@
+h1. Multilingual FrameNet 
+
+Welcome to the Multilingual FrameNet wiki!
+
+We plan to use this Github repository to exchange ideas and data about the Multilingua FrameNet project.  Although the project really got kicked off at the meeting in Juiz de Fora, Brazil, in October, we made a lot of progress at the meeting in March, too.  The agenda of that meeting is 
