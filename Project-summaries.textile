@@ -93,7 +93,7 @@ h3. No representative present
 *Publications:*
 
 |_. Project | Frames | LUs | Anno Frames | Anno Sets |
-| Spanish FrameNet   | 300| 1,350| 100| 4|
+| Spanish FrameNet   | 300| 1,350| 100| 4 (?)|
 
 *Summary:*
 *Publications:*
