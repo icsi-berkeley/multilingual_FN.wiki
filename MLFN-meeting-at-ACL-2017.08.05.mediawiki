@@ -1,2 +1,13 @@
-==Topics from survey==
-* 
+==Proposed Topics, based on responses from survey:==
+* Comparable situations and different framing
+* What are the implications for FS/CxG in choosing to represent meaning in frames/Cxnx?
+* What sort of annotation will produce the most useful cross-linguistic information?
+* Determining universality of semantic frames; Defining criteria for universal and language-specific frames
+* Shared Annotation tasks and data extraction from them.
+* Tools for annotation and alignment of parallel and comparable texts
+* Differences in frame usages across languages
+* (preliminary) results of parallel annotation
+* Multilingual annotation (frames and constructions)
+* Web Tool (FrameNet Brasil) vs. WebAnno 3 (https://webanno.github.io)
+* Results of parallel annotation study
+* MLFN Applications!
