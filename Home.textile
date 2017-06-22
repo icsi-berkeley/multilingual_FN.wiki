@@ -11,5 +11,3 @@ Next meeting: "August 5, 2017 in Vancouver":https://github.com/icsi-berkeley/mul
 -----------------
 
 This material is based in part upon work supported by the National Science Foundation under Grant No. 1629989. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
-
-Test
