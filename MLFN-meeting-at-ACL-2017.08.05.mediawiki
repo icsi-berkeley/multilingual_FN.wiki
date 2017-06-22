@@ -1,3 +1,18 @@
+==Time:==
+August 5, 2017, ~9:00-17:00
+
+This is the day after the last workshop at ACL.
+
+==Location:==
+[http://www.empirelandmarkhotel.com Empire Landmark Hotel] 
+<pre>
+1400 Robson Street
+Vancouver, BC, Canada V6G 1B9
+Tel: 604-687-0511
+Fax: 604-687-2801
+</pre>
+Robson St. is a busy shopping and restaurant street; according to Google maps, the Empire Landmark is a seven-minute walk from the ACL conference hotel, the Westin Bayshore. 
+
 ==Proposed Topics, based on responses from survey:==
 * Shared Annotation tasks and data extraction from them 
 ** Multilingual annotation (both frames and constructions)
