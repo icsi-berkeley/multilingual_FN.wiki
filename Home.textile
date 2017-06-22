@@ -1,12 +1,12 @@
 h1. Multilingual FrameNet 
 
-h2. [https://github.com/icsi-berkeley/multilingual_FN/wiki/MLFN-meeting-at-ACL-2017.08.05 Topics are now posted] for the MLFN meeting in Vancouver!  
+h2. Topics are now posted for the "MLFN meeting in Vancouver!":https://github.com/icsi-berkeley/multilingual_FN/wiki/MLFN-meeting-at-ACL-2017.08.05   
 
 h3. Welcome to the Multilingual FrameNet wiki!
 
 We plan to use this Github repository to exchange ideas and data about the Multilingual FrameNet project.   The project really got kicked off at the "FrameNet workshop":http://www.ufjf.br/iccg9/home/international-framenet-workshop/ as part of ICCG9 in Juiz de Fora, Brazil, in October, but we made further progress at the meeting at ICSI in March, too.  The agenda of that meeting is "here":https://github.com/icsi-berkeley/multilingual_FN/wiki/Agenda-2017.03.25-26-MLFN-Meeting, and the "action plan":https://github.com/icsi-berkeley/multilingual_FN/wiki/MLFN---%22The-Plan%22 that came out of it is also on this wiki. 
 
-Next meeting: [https://github.com/icsi-berkeley/multilingual_FN/wiki/MLFN-meeting-at-ACL-2017.08.05 August 5, 2017 in Vancouver], right after the annual ACL meeting. 
+Next meeting: "August 5, 2017 in Vancouver":https://github.com/icsi-berkeley/multilingual_FN/wiki/MLFN-meeting-at-ACL-2017.08.05, right after the annual ACL meeting. 
 
 -----------------
 
