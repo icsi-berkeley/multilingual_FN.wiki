@@ -8,5 +8,5 @@
 * Determining how general semantic frames are; defining criteria for universal and language-specific frames
 ** How to deal with comparable situations with different framing in different languages
 ** Differences in frame usages across languages
-* What are the implications for Frame Semantics or Construction Grammar of choosing to represent meaning in frames vs. constructions?
+* What are the implications for Frame Semantics and Construction Grammar of choosing to represent meaning in frames vs. constructions?
 * What kinds of applications will MLFN have? How can we demonstrate, develop, and encourage others to develop them?
