@@ -1,3 +1,4 @@
+__NOTOC__
 ===Time:===
 Saturday, August 5, 2017, ~9:00-17:00
 
@@ -14,6 +15,9 @@ Fax: 604-687-2801
 Robson St. is a busy shopping and restaurant street in the West End neighborhood of Vancouver.  According to Google maps, the Empire Landmark is a seven-minute walk from the ACL conference hotel, the Westin Bayshore. 
 
 ===Proposed Agenda===
+* Reports from FrameNets in other Languages
+** Kyoko Ohara: Japanese FrameNet
+** Nomunds Gruzītīs: Latvian FrameNet
 * Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet
 * Collin Baker: Viewing FrameNet as Graph Structures
 * Luca Gilardi: Richer data structures for FrameNets and Progress on Aligning across Language
