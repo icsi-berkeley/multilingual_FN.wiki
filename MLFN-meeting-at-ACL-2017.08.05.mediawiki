@@ -18,8 +18,8 @@ Robson St. is a busy shopping and restaurant street in the West End neighborhood
 * Reports from FrameNets in other Languages
 ** Kyoko Ohara: Japanese FrameNet
 ** Nomunds Gruzītīs: Latvian FrameNet
-* Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet
 * Collin Baker: Viewing FrameNet as Graph Structures
+* Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet
 * Luca Gilardi: Richer data structures for FrameNets and Progress on Aligning across Language
 ** Managing the emerging MLFN database--infrastructure for coordinated development
 * Sam Thomson: Recent Developments at Noah Smith's ARK Lab(s)
