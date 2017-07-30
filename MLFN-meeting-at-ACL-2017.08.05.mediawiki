@@ -17,7 +17,7 @@ Robson St. is a busy shopping and restaurant street in the West End neighborhood
 ===Proposed Agenda===
 * Reports from FrameNets in other Languages (20 minutes)
 ** Kyoko Ohara: Japanese FrameNet and the Japanese Constructicon
-** Key-SUn Choi: The current development of Korean FrameNet
+** Key-Sun Choi: The current development of Korean FrameNet
 ** Nomunds Gruzītīs: Latvian FrameNet
 * Collin Baker: Viewing FrameNet as Graph Structures (20 minutes)
 * Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet (20 minutes)
