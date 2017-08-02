@@ -23,11 +23,14 @@ Robson St. is a busy shopping and restaurant street in the West End neighborhood
 * Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet (20 minutes)
 * Luca Gilardi: Richer data structures for FrameNets and Progress on Aligning across Language (25 minutes)
 ** Managing the emerging MLFN database--infrastructure for coordinated development
+* 10:35-10:45: Coffee Break
 * Sam Thomson: Report from Noah Smith's ARK Lab (15 minutes)
 ** Open-SESAME: Frame-Semantic Parsing with Softmax-Margin Segmental RNNs and a Syntactic Scaffold
 * Practicum on the new annotation tool from FrameNet Brasil (and ICSI) (40 minutes)
 ** (Now available for the parallel annotation task we decided on at our March meeting in Berkeley.)
+12:00-13:30 Lunch (on your own-- either at the top of the Empire Landmark tower, or in one of the many restaurants in the neighborhood)
 * General discussion of topics from survey (listed below)
+14:30-14:45 Coffee break
 * Next steps for the MLFN resource:
 ** Display of MLFN data (on the ICSI public website?)
 ** Central annotation tool vs. separate annotation tools
