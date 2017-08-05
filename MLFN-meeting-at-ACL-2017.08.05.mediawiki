@@ -24,11 +24,11 @@ Robson St. is a busy shopping and restaurant street in the West End neighborhood
 * 10:30-10:45: Coffee Break
 * Luca Gilardi: Richer data structures for FrameNets and Progress on Aligning across Language (25 minutes)
 ** Managing the emerging MLFN database--infrastructure for coordinated development
-* Practicum on the new annotation tool from FrameNet Brasil (and ICSI) (40 minutes)
-** (Now available for the parallel annotation task we decided on at our March meeting in Berkeley.)
-12:00-13:30 Lunch (on your own, in one of the many restaurants in the neighborhood)
 * Sam Thomson: Report from Noah Smith's ARK Lab (15 minutes)
 ** Open-SESAME: Frame-Semantic Parsing with Softmax-Margin Segmental RNNs and a Syntactic Scaffold
+12:00-13:30 Lunch (on your own, in one of the many restaurants in the neighborhood)
+* Practicum on the new annotation tool from FrameNet Brasil (and ICSI) (40 minutes)
+** (Now available for the parallel annotation task we decided on at our March meeting in Berkeley.)
 * General discussion of topics from survey (listed below)
 14:30-14:45 Coffee break
 * Next steps for the MLFN resource:
