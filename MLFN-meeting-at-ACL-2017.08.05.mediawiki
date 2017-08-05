@@ -15,20 +15,20 @@ Fax: 604-687-2801
 Robson St. is a busy shopping and restaurant street in the West End neighborhood of Vancouver.  According to Google maps, the Empire Landmark is a seven-minute walk from the ACL conference hotel, the Westin Bayshore. 
 
 ===Proposed Agenda===
-* Reports from FrameNets in other Languages (30 minutes)
+* Reports from FrameNets in other Languages (40 minutes)
 ** Kyoko Ohara: FrameNet vs. Constructicon: A Case study in Japanese FrameNet
 ** Key-Sun Choi: The current development of Korean FrameNet
 ** Nomunds Gruzītīs: Latvian FrameNet
 * Collin Baker: Viewing FrameNet as Graph Structures (20 minutes)
 * Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet (20 minutes)
+* 10:30-10:45: Coffee Break
 * Luca Gilardi: Richer data structures for FrameNets and Progress on Aligning across Language (25 minutes)
 ** Managing the emerging MLFN database--infrastructure for coordinated development
-* 10:35-10:45: Coffee Break
-* Sam Thomson: Report from Noah Smith's ARK Lab (15 minutes)
-** Open-SESAME: Frame-Semantic Parsing with Softmax-Margin Segmental RNNs and a Syntactic Scaffold
 * Practicum on the new annotation tool from FrameNet Brasil (and ICSI) (40 minutes)
 ** (Now available for the parallel annotation task we decided on at our March meeting in Berkeley.)
-12:00-13:30 Lunch (on your own-- either at the top of the Empire Landmark tower, or in one of the many restaurants in the neighborhood)
+12:00-13:30 Lunch (on your own, in one of the many restaurants in the neighborhood)
+* Sam Thomson: Report from Noah Smith's ARK Lab (15 minutes)
+** Open-SESAME: Frame-Semantic Parsing with Softmax-Margin Segmental RNNs and a Syntactic Scaffold
 * General discussion of topics from survey (listed below)
 14:30-14:45 Coffee break
 * Next steps for the MLFN resource:
