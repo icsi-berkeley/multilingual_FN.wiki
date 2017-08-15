@@ -59,7 +59,7 @@ Upcoming meeting candidates:
 *  EMNLP 2018: Sep./Oct.?
 
 
-===Proposed Agenda===
+===Agenda===
 * Reports from FrameNets in other Languages (40 minutes)
 ** Kyoko Ohara: FrameNet vs. Constructicon: A Case study in Japanese FrameNet
 ** Key-Sun Choi: The current development of Korean FrameNet
