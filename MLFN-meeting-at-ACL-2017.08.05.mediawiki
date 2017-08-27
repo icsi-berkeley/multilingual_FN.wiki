@@ -61,9 +61,9 @@ Upcoming meeting candidates:
 
 ===Agenda===
 * Reports from FrameNets in other Languages (40 minutes)
-** Kyoko Ohara: FrameNet vs. Constructicon: A Case study in Japanese FrameNet
-** Key-Sun Choi: The current development of Korean FrameNet
-** Normunds Grūzītis: Latvian FrameNet
+** Kyoko Ohara: "FrameNet vs. Constructicon: A Case study in Japanese FrameNet":https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/FN-CxN-JFN.pdf
+** Key-Sun Choi: "The current development of Korean FrameNet":https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/KoFrameNet-170805.pdf
+** Normunds Grūzītis: "Latvian FrameNet":https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/FrameNet-LV.pdf
 * Collin Baker: Viewing FrameNet as Graph Structures (20 minutes)
 * Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet (20 minutes)
 * 10:30-10:45: Coffee Break
