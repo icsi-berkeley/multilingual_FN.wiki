@@ -64,12 +64,12 @@ Upcoming meeting candidates:
 ** Kyoko Ohara: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/FN-CxN-JFN.pdf FrameNet vs. Constructicon: A Case study in Japanese FrameNet]
 ** Key-Sun Choi: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/KoFrameNet-170805.pdf The current development of Korean FrameNet]
 ** Normunds Grūzītis: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/FrameNet-LV.pdf Latvian FrameNet]
-* Collin Baker: Viewing FrameNet as Graph Structures (20 minutes)
-* Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet (20 minutes)
+* Collin Baker: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/FNasGraph3.pdf Viewing FrameNet as Graph Structures] (20 minutes)
+* Ellen Dodge: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/ECG%20constructions%20and%20MLFN_dodge%20(1).pdf Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet] (20 minutes)
 * 10:30-10:45: Coffee Break
-* Luca Gilardi: Richer data structures for FrameNets and Progress on Aligning across Language (25 minutes)
+* Luca Gilardi: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/Multilingual%20FrameNet%202-2.pdf Richer data structures for FrameNets and Progress on Aligning across Language] (25 minutes)
 ** Managing the emerging MLFN database--infrastructure for coordinated development
-* Sam Thomson: Report from Noah Smith's ARK Lab (15 minutes)
+* Sam Thomson: [https://github.com/icsi-berkeley/multilingual_FN/blob/master/meetings/Vancouver%202017.08.05/2017_fnmeeting_sthomson_slides.pdf Report from Noah Smith's ARK Lab] (15 minutes)
 ** Open-SESAME: Frame-Semantic Parsing with Softmax-Margin Segmental RNNs and a Syntactic Scaffold
 12:00-13:30 Lunch (on your own, in one of the many restaurants in the neighborhood)
 * Practicum on the new annotation tool from FrameNet Brasil (and ICSI) (40 minutes)
