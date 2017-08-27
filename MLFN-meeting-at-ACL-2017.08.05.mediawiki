@@ -63,7 +63,7 @@ Upcoming meeting candidates:
 * Reports from FrameNets in other Languages (40 minutes)
 ** Kyoko Ohara: FrameNet vs. Constructicon: A Case study in Japanese FrameNet
 ** Key-Sun Choi: The current development of Korean FrameNet
-** Nomunds Gruzītīs: Latvian FrameNet
+** Normunds Grūzītis: Latvian FrameNet
 * Collin Baker: Viewing FrameNet as Graph Structures (20 minutes)
 * Ellen Dodge: Coordinated Development of Embodied Construction Grammar (ECG) and FrameNet (20 minutes)
 * 10:30-10:45: Coffee Break
